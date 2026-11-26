@@ -42,6 +42,10 @@
 build/
 Build/
 build-*/
+.vscode/
+
+# Third party files
+third_party/
 
 # CMake generated files
 CMakeFiles/
